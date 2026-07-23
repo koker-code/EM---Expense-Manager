@@ -18,13 +18,13 @@ def main():
             funciones.añadir_gasto()
         elif opcion == 2:
             print("==========( Gastos )=========")
-            funciones.mostrar_gastos()
+            funciones.mostrar_gasto()
         elif opcion == 3:
             print("==========( Eliminando )=========")
             funciones.eliminar_gasto()
         elif opcion == 4:
             print("==========( Editando )=========")
-            funciones.editar_gastos()
+            funciones.editar_gasto()
         elif opcion == 5:
             print("Saliendo...")
             break
